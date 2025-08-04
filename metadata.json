@@ -1,0 +1,5 @@
+{
+  "name": "AI Stock Insight",
+  "description": "An application that leverages AI to provide daily stock recommendations for Intraday and BTST (Buy Today, Sell Tomorrow) trading, based on market analysis.",
+  "requestFramePermissions": []
+}
